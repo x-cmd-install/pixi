@@ -30,8 +30,8 @@ Overall score: **5.2 / 10**
 
 Lowest-scoring checks:
 
-- **Packaging** (-1/10) — packaging workflow not detected
 - **Dangerous-Workflow** (0/10) — dangerous workflow patterns detected
+- **Packaging** (-1/10) — packaging workflow not detected
 - **Binary-Artifacts** (1/10) — binaries present in source code
 
 ## Source
@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 8,022 · **Forks**: 606 · **Open issues**: 2,819 · **Contributors**: 311
+- **Stars**: 8,026 · **Forks**: 607 · **Open issues**: 2,819 · **Contributors**: 311
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 4 | 107 | 21 | 17 | 30 | 0 |
-| last60d | 2026-09-29 | 7 | 269 | 25 | 50 | 64 | 0 |
-| 90d | 2026-08-30 | 10 | 339 | 26 | 66 | 93 | 0 |
-| last180d | 2026-06-01 | 29 | 703 | 32 | 192 | 161 | 0 |
-| 360d | 2025-12-03 | 46 | 1260 | 33 | 475 | 258 | 0 |
-| last720d | 2024-12-08 | 90 | 2333 | 33 | 1268 | 456 | 2328 |
+| 30d | 2026-10-30 | 4 | 96 | 21 | 16 | 30 | 0 |
+| last60d | 2026-09-30 | 7 | 260 | 25 | 49 | 64 | 0 |
+| 90d | 2026-08-31 | 10 | 335 | 26 | 66 | 93 | 0 |
+| last180d | 2026-06-02 | 28 | 692 | 32 | 191 | 161 | 0 |
+| 360d | 2025-12-04 | 45 | 1253 | 33 | 473 | 258 | 0 |
+| last720d | 2024-12-09 | 90 | 2328 | 33 | 1262 | 456 | 2328 |
 
 ## Release assets
 
@@ -109,4 +109,4 @@ Install metadata for pixi lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T08:21:15Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T08:22:10Z._
