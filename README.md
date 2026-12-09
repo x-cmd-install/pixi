@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.86.0` (2026-12-03)
-- **Last commit**: 2026-12-08
+- **Last commit**: 2026-12-09
 - **Assets in release**: 30
 
 ## Popularity
 
-- **Stars**: 8,044 · **Forks**: 611 · **Open issues**: 2,827 · **Contributors**: 312
+- **Stars**: 8,043 · **Forks**: 611 · **Open issues**: 2,828 · **Contributors**: 312
 
 ## Totals (cumulative)
 
-- **Releases**: 156 · **Merged PRs**: 3670 · **Open PRs**: 30 · **Closed issues**: 2257 · **Open issues**: 570 · **Commits**: 3986
+- **Releases**: 156 · **Merged PRs**: 3674 · **Open PRs**: 29 · **Closed issues**: 2257 · **Open issues**: 571 · **Commits**: 3990
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 3 | 110 | 17 | 13 | 28 | 100 |
-| last60d | 2026-10-09 | 8 | 267 | 21 | 37 | 59 | 267 |
-| 90d | 2026-09-09 | 9 | 361 | 21 | 63 | 87 | 376 |
-| last180d | 2026-06-11 | 27 | 698 | 28 | 177 | 162 | 712 |
-| 360d | 2025-12-13 | 45 | 1277 | 30 | 460 | 260 | 1256 |
-| last720d | 2024-12-18 | 87 | 2354 | 30 | 1247 | 459 | 2356 |
+| 30d | 2026-11-09 | 3 | 112 | 15 | 12 | 25 | 104 |
+| last60d | 2026-10-10 | 8 | 270 | 20 | 35 | 59 | 271 |
+| 90d | 2026-09-10 | 9 | 365 | 20 | 62 | 88 | 380 |
+| last180d | 2026-06-12 | 27 | 694 | 27 | 177 | 162 | 716 |
+| 360d | 2025-12-14 | 45 | 1281 | 29 | 459 | 261 | 1260 |
+| last720d | 2024-12-19 | 87 | 2352 | 29 | 1243 | 459 | 2357 |
 
 ## Release assets
 
@@ -109,4 +109,4 @@ Install metadata for pixi lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T11:12:14Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T12:17:37Z._
