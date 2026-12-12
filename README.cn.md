@@ -48,22 +48,22 @@ x install pixi
 
 ## 流行度
 
-- **Star**: 8,052 · **Fork**: 614 · **开放 issue**: 2,831 · **贡献者**: 312
+- **Star**: 8,053 · **Fork**: 613 · **开放 issue**: 2,832 · **贡献者**: 312
 
 ## 累计统计
 
-- **发布数**: 156 · **已合并 PR**: 3679 · **开放 PR**: 29 · **已关闭 issue**: 2259 · **开放 issue**: 572 · **提交数**: 3995
+- **发布数**: 156 · **已合并 PR**: 3679 · **开放 PR**: 29 · **已关闭 issue**: 2259 · **开放 issue**: 573 · **提交数**: 3995
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 2 | 101 | 15 | 7 | 26 | 109 |
-| last60d | 2026-10-12 | 8 | 271 | 20 | 33 | 59 | 276 |
-| 90d | 2026-09-12 | 9 | 369 | 20 | 63 | 88 | 385 |
-| last180d | 2026-06-14 | 27 | 699 | 27 | 179 | 163 | 721 |
-| 360d | 2025-12-16 | 45 | 1272 | 29 | 456 | 261 | 1265 |
-| last720d | 2024-12-21 | 86 | 2351 | 29 | 1244 | 459 | 2347 |
+| 30d | 2026-11-12 | 2 | 99 | 15 | 7 | 26 | 109 |
+| last60d | 2026-10-13 | 8 | 248 | 20 | 33 | 60 | 276 |
+| 90d | 2026-09-13 | 9 | 369 | 20 | 63 | 89 | 385 |
+| last180d | 2026-06-15 | 27 | 694 | 27 | 178 | 164 | 721 |
+| 360d | 2025-12-17 | 45 | 1267 | 29 | 456 | 261 | 1265 |
+| last720d | 2024-12-22 | 86 | 2351 | 29 | 1243 | 460 | 2347 |
 
 ## Release 资产
 
@@ -100,6 +100,17 @@ x install pixi
 | [source.tar.gz](https://github.com/prefix-dev/pixi/releases/download/v0.86.0/source.tar.gz) | 19.5 MiB | `native/unknown` |
 | [source.tar.gz.sha256](https://github.com/prefix-dev/pixi/releases/download/v0.86.0/source.tar.gz.sha256) | 80 B | `other` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/pixi) 上共有 **53** 个发行版报告此项目。**11** 个 ✅ 已是最新上游版本，**36** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Arch | `0.86.0` | ✅ latest |
+| Homebrew | `0.86.0` | ✅ latest |
+| Nix unstable | `0.85.0` | ⚠️ outdated |
+| Alpine edge | `0.24.2` | ⚠️ outdated |
+
 ## 改进这些数据
 
 pixi 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `pixi` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -109,4 +120,4 @@ pixi 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261211.yml` · 2026-12-11T16:30:13Z._
+_数据快照: `data/card/261212.yml` · 2026-12-12T15:29:05Z._

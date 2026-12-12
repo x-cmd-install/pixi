@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 8,052 · **Forks**: 614 · **Open issues**: 2,831 · **Contributors**: 312
+- **Stars**: 8,053 · **Forks**: 613 · **Open issues**: 2,832 · **Contributors**: 312
 
 ## Totals (cumulative)
 
-- **Releases**: 156 · **Merged PRs**: 3679 · **Open PRs**: 29 · **Closed issues**: 2259 · **Open issues**: 572 · **Commits**: 3995
+- **Releases**: 156 · **Merged PRs**: 3679 · **Open PRs**: 29 · **Closed issues**: 2259 · **Open issues**: 573 · **Commits**: 3995
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 2 | 101 | 15 | 7 | 26 | 109 |
-| last60d | 2026-10-12 | 8 | 271 | 20 | 33 | 59 | 276 |
-| 90d | 2026-09-12 | 9 | 369 | 20 | 63 | 88 | 385 |
-| last180d | 2026-06-14 | 27 | 699 | 27 | 179 | 163 | 721 |
-| 360d | 2025-12-16 | 45 | 1272 | 29 | 456 | 261 | 1265 |
-| last720d | 2024-12-21 | 86 | 2351 | 29 | 1244 | 459 | 2347 |
+| 30d | 2026-11-12 | 2 | 99 | 15 | 7 | 26 | 109 |
+| last60d | 2026-10-13 | 8 | 248 | 20 | 33 | 60 | 276 |
+| 90d | 2026-09-13 | 9 | 369 | 20 | 63 | 89 | 385 |
+| last180d | 2026-06-15 | 27 | 694 | 27 | 178 | 164 | 721 |
+| 360d | 2025-12-17 | 45 | 1267 | 29 | 456 | 261 | 1265 |
+| last720d | 2024-12-22 | 86 | 2351 | 29 | 1243 | 460 | 2347 |
 
 ## Release assets
 
@@ -100,6 +100,17 @@ Lowest-scoring checks:
 | [source.tar.gz](https://github.com/prefix-dev/pixi/releases/download/v0.86.0/source.tar.gz) | 19.5 MiB | `native/unknown` |
 | [source.tar.gz.sha256](https://github.com/prefix-dev/pixi/releases/download/v0.86.0/source.tar.gz.sha256) | 80 B | `other` |
 
+## Distribution status
+
+Reported by **53** distros on [repology.org](https://repology.org/project/pixi). **11** are ✅ on the latest upstream release, **36** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `0.86.0` | ✅ latest |
+| Homebrew | `0.86.0` | ✅ latest |
+| Nix unstable | `0.85.0` | ⚠️ outdated |
+| Alpine edge | `0.24.2` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for pixi lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `pixi` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -109,4 +120,4 @@ Install metadata for pixi lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T16:30:11Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T15:29:03Z._
