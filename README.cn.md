@@ -14,11 +14,11 @@ x install pixi
 
 ## 代码洞察
 
-合计: **317,737** 行代码（覆盖前 5 种语言、共 **1581** 个文件）。
+合计: **318,208** 行代码（覆盖前 5 种语言、共 **1581** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Rust | 236,109 | 10,617 | 28,337 | 704 |
+| Rust | 236,580 | 10,617 | 28,462 | 704 |
 | Python | 32,592 | 1,933 | 5,621 | 199 |
 | Json | 30,885 | 0 | 0 | 89 |
 | Toml | 9,500 | 974 | 1,528 | 502 |
@@ -26,7 +26,7 @@ x install pixi
 
 ## OpenSSF Scorecard 评分
 
-总评分: **6.1 / 10**
+总评分: **6 / 10**
 
 评分最低的几项:
 
@@ -42,63 +42,63 @@ x install pixi
 
 ## 发布
 
-- **最新版本**: `v0.86.0` (2026-12-03)
-- **最近提交**: 2026-12-14
+- **最新版本**: `v0.87.0` (2026-12-14)
+- **最近提交**: 2026-12-15
 - **Release 含资产**: 30 个
 
 ## 流行度
 
-- **Star**: 8,056 · **Fork**: 613 · **开放 issue**: 2,836 · **贡献者**: 312
+- **Star**: 8,057 · **Fork**: 614 · **开放 issue**: 2,839 · **贡献者**: 312
 
 ## 累计统计
 
-- **发布数**: 156 · **已合并 PR**: 3687 · **开放 PR**: 27 · **已关闭 issue**: 2265 · **开放 issue**: 571 · **提交数**: 4003
+- **发布数**: 157 · **已合并 PR**: 3699 · **开放 PR**: 32 · **已关闭 issue**: 2266 · **开放 issue**: 573 · **提交数**: 4015
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 2 | 95 | 13 | 11 | 23 | 95 |
-| last60d | 2026-10-15 | 7 | 246 | 16 | 39 | 55 | 236 |
-| 90d | 2026-09-15 | 9 | 368 | 18 | 68 | 86 | 368 |
-| last180d | 2026-06-17 | 27 | 693 | 25 | 177 | 160 | 698 |
-| 360d | 2025-12-19 | 43 | 1266 | 27 | 456 | 256 | 1260 |
-| last720d | 2024-12-24 | 86 | 2353 | 27 | 1246 | 458 | 2352 |
+| 30d | 2026-11-15 | 3 | 107 | 18 | 12 | 25 | 107 |
+| last60d | 2026-10-16 | 8 | 254 | 21 | 40 | 57 | 248 |
+| 90d | 2026-09-16 | 9 | 376 | 23 | 68 | 86 | 380 |
+| last180d | 2026-06-18 | 28 | 699 | 30 | 175 | 162 | 710 |
+| 360d | 2025-12-20 | 44 | 1278 | 32 | 456 | 255 | 1272 |
+| last720d | 2024-12-25 | 86 | 2365 | 32 | 1246 | 460 | 2364 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [install.ps1](https://github.com/prefix-dev/pixi/releases/download/v0.86.0/install.ps1) | 8.9 KiB | `other` |
-| [install.sh](https://github.com/prefix-dev/pixi/releases/download/v0.86.0/install.sh) | 9.4 KiB | `other` |
-| [pixi-aarch64-apple-darwin](https://github.com/prefix-dev/pixi/releases/download/v0.86.0/pixi-aarch64-apple-darwin) | 61.1 MiB | `native/darwin/arm64` |
-| [pixi-aarch64-apple-darwin.tar.gz](https://github.com/prefix-dev/pixi/releases/download/v0.86.0/pixi-aarch64-apple-darwin.tar.gz) | 28.7 MiB | `native/darwin/arm64` |
-| [pixi-aarch64-apple-darwin.tar.gz.sha256](https://github.com/prefix-dev/pixi/releases/download/v0.86.0/pixi-aarch64-apple-darwin.tar.gz.sha256) | 99 B | `native/darwin/arm64` |
-| [pixi-aarch64-pc-windows-msvc.exe](https://github.com/prefix-dev/pixi/releases/download/v0.86.0/pixi-aarch64-pc-windows-msvc.exe) | 84.0 MiB | `native/win/arm64` |
-| [pixi-aarch64-pc-windows-msvc.msi](https://github.com/prefix-dev/pixi/releases/download/v0.86.0/pixi-aarch64-pc-windows-msvc.msi) | 38.2 MiB | `native/win/arm64` |
-| [pixi-aarch64-pc-windows-msvc.msi.sha256](https://github.com/prefix-dev/pixi/releases/download/v0.86.0/pixi-aarch64-pc-windows-msvc.msi.sha256) | 99 B | `native/win/arm64` |
-| [pixi-aarch64-pc-windows-msvc.zip](https://github.com/prefix-dev/pixi/releases/download/v0.86.0/pixi-aarch64-pc-windows-msvc.zip) | 35.1 MiB | `native/win/arm64` |
-| [pixi-aarch64-pc-windows-msvc.zip.sha256](https://github.com/prefix-dev/pixi/releases/download/v0.86.0/pixi-aarch64-pc-windows-msvc.zip.sha256) | 99 B | `native/win/arm64` |
-| [pixi-aarch64-unknown-linux-musl](https://github.com/prefix-dev/pixi/releases/download/v0.86.0/pixi-aarch64-unknown-linux-musl) | 74.4 MiB | `native/linux/arm64/musl` |
-| [pixi-aarch64-unknown-linux-musl.tar.gz](https://github.com/prefix-dev/pixi/releases/download/v0.86.0/pixi-aarch64-unknown-linux-musl.tar.gz) | 34.7 MiB | `native/linux/arm64/musl` |
-| [pixi-aarch64-unknown-linux-musl.tar.gz.sha256](https://github.com/prefix-dev/pixi/releases/download/v0.86.0/pixi-aarch64-unknown-linux-musl.tar.gz.sha256) | 105 B | `native/linux/arm64/musl` |
-| [pixi-riscv64gc-unknown-linux-gnu](https://github.com/prefix-dev/pixi/releases/download/v0.86.0/pixi-riscv64gc-unknown-linux-gnu) | 74.8 MiB | `native/linux/riscv64/glibc` |
-| [pixi-riscv64gc-unknown-linux-gnu.tar.gz](https://github.com/prefix-dev/pixi/releases/download/v0.86.0/pixi-riscv64gc-unknown-linux-gnu.tar.gz) | 37.1 MiB | `native/linux/riscv64/glibc` |
-| [pixi-riscv64gc-unknown-linux-gnu.tar.gz.sha256](https://github.com/prefix-dev/pixi/releases/download/v0.86.0/pixi-riscv64gc-unknown-linux-gnu.tar.gz.sha256) | 106 B | `native/linux/riscv64/glibc` |
-| [pixi-x86_64-apple-darwin](https://github.com/prefix-dev/pixi/releases/download/v0.86.0/pixi-x86_64-apple-darwin) | 82.1 MiB | `native/darwin/x64` |
-| [pixi-x86_64-apple-darwin.tar.gz](https://github.com/prefix-dev/pixi/releases/download/v0.86.0/pixi-x86_64-apple-darwin.tar.gz) | 35.8 MiB | `native/darwin/x64` |
-| [pixi-x86_64-apple-darwin.tar.gz.sha256](https://github.com/prefix-dev/pixi/releases/download/v0.86.0/pixi-x86_64-apple-darwin.tar.gz.sha256) | 98 B | `native/darwin/x64` |
-| [pixi-x86_64-pc-windows-msvc.exe](https://github.com/prefix-dev/pixi/releases/download/v0.86.0/pixi-x86_64-pc-windows-msvc.exe) | 86.2 MiB | `native/win/x64` |
-| [pixi-x86_64-pc-windows-msvc.msi](https://github.com/prefix-dev/pixi/releases/download/v0.86.0/pixi-x86_64-pc-windows-msvc.msi) | 35.9 MiB | `native/win/x64` |
-| [pixi-x86_64-pc-windows-msvc.msi.sha256](https://github.com/prefix-dev/pixi/releases/download/v0.86.0/pixi-x86_64-pc-windows-msvc.msi.sha256) | 98 B | `native/win/x64` |
-| [pixi-x86_64-pc-windows-msvc.zip](https://github.com/prefix-dev/pixi/releases/download/v0.86.0/pixi-x86_64-pc-windows-msvc.zip) | 32.9 MiB | `native/win/x64` |
-| [pixi-x86_64-pc-windows-msvc.zip.sha256](https://github.com/prefix-dev/pixi/releases/download/v0.86.0/pixi-x86_64-pc-windows-msvc.zip.sha256) | 98 B | `native/win/x64` |
-| [pixi-x86_64-unknown-linux-musl](https://github.com/prefix-dev/pixi/releases/download/v0.86.0/pixi-x86_64-unknown-linux-musl) | 70.8 MiB | `native/linux/x64/musl` |
-| [pixi-x86_64-unknown-linux-musl.tar.gz](https://github.com/prefix-dev/pixi/releases/download/v0.86.0/pixi-x86_64-unknown-linux-musl.tar.gz) | 31.9 MiB | `native/linux/x64/musl` |
-| [pixi-x86_64-unknown-linux-musl.tar.gz.sha256](https://github.com/prefix-dev/pixi/releases/download/v0.86.0/pixi-x86_64-unknown-linux-musl.tar.gz.sha256) | 104 B | `native/linux/x64/musl` |
-| [sha256.sum](https://github.com/prefix-dev/pixi/releases/download/v0.86.0/sha256.sum) | 986 B | `other` |
-| [source.tar.gz](https://github.com/prefix-dev/pixi/releases/download/v0.86.0/source.tar.gz) | 19.5 MiB | `native/unknown` |
-| [source.tar.gz.sha256](https://github.com/prefix-dev/pixi/releases/download/v0.86.0/source.tar.gz.sha256) | 80 B | `other` |
+| [install.ps1](https://github.com/prefix-dev/pixi/releases/download/v0.87.0/install.ps1) | 8.9 KiB | `other` |
+| [install.sh](https://github.com/prefix-dev/pixi/releases/download/v0.87.0/install.sh) | 9.4 KiB | `other` |
+| [pixi-aarch64-apple-darwin](https://github.com/prefix-dev/pixi/releases/download/v0.87.0/pixi-aarch64-apple-darwin) | 62.8 MiB | `native/darwin/arm64` |
+| [pixi-aarch64-apple-darwin.tar.gz](https://github.com/prefix-dev/pixi/releases/download/v0.87.0/pixi-aarch64-apple-darwin.tar.gz) | 29.5 MiB | `native/darwin/arm64` |
+| [pixi-aarch64-apple-darwin.tar.gz.sha256](https://github.com/prefix-dev/pixi/releases/download/v0.87.0/pixi-aarch64-apple-darwin.tar.gz.sha256) | 99 B | `native/darwin/arm64` |
+| [pixi-aarch64-pc-windows-msvc.exe](https://github.com/prefix-dev/pixi/releases/download/v0.87.0/pixi-aarch64-pc-windows-msvc.exe) | 85.8 MiB | `native/win/arm64` |
+| [pixi-aarch64-pc-windows-msvc.msi](https://github.com/prefix-dev/pixi/releases/download/v0.87.0/pixi-aarch64-pc-windows-msvc.msi) | 38.9 MiB | `native/win/arm64` |
+| [pixi-aarch64-pc-windows-msvc.msi.sha256](https://github.com/prefix-dev/pixi/releases/download/v0.87.0/pixi-aarch64-pc-windows-msvc.msi.sha256) | 99 B | `native/win/arm64` |
+| [pixi-aarch64-pc-windows-msvc.zip](https://github.com/prefix-dev/pixi/releases/download/v0.87.0/pixi-aarch64-pc-windows-msvc.zip) | 35.8 MiB | `native/win/arm64` |
+| [pixi-aarch64-pc-windows-msvc.zip.sha256](https://github.com/prefix-dev/pixi/releases/download/v0.87.0/pixi-aarch64-pc-windows-msvc.zip.sha256) | 99 B | `native/win/arm64` |
+| [pixi-aarch64-unknown-linux-musl](https://github.com/prefix-dev/pixi/releases/download/v0.87.0/pixi-aarch64-unknown-linux-musl) | 76.2 MiB | `native/linux/arm64/musl` |
+| [pixi-aarch64-unknown-linux-musl.tar.gz](https://github.com/prefix-dev/pixi/releases/download/v0.87.0/pixi-aarch64-unknown-linux-musl.tar.gz) | 35.6 MiB | `native/linux/arm64/musl` |
+| [pixi-aarch64-unknown-linux-musl.tar.gz.sha256](https://github.com/prefix-dev/pixi/releases/download/v0.87.0/pixi-aarch64-unknown-linux-musl.tar.gz.sha256) | 105 B | `native/linux/arm64/musl` |
+| [pixi-riscv64gc-unknown-linux-gnu](https://github.com/prefix-dev/pixi/releases/download/v0.87.0/pixi-riscv64gc-unknown-linux-gnu) | 76.2 MiB | `native/linux/riscv64/glibc` |
+| [pixi-riscv64gc-unknown-linux-gnu.tar.gz](https://github.com/prefix-dev/pixi/releases/download/v0.87.0/pixi-riscv64gc-unknown-linux-gnu.tar.gz) | 37.7 MiB | `native/linux/riscv64/glibc` |
+| [pixi-riscv64gc-unknown-linux-gnu.tar.gz.sha256](https://github.com/prefix-dev/pixi/releases/download/v0.87.0/pixi-riscv64gc-unknown-linux-gnu.tar.gz.sha256) | 106 B | `native/linux/riscv64/glibc` |
+| [pixi-x86_64-apple-darwin](https://github.com/prefix-dev/pixi/releases/download/v0.87.0/pixi-x86_64-apple-darwin) | 84.3 MiB | `native/darwin/x64` |
+| [pixi-x86_64-apple-darwin.tar.gz](https://github.com/prefix-dev/pixi/releases/download/v0.87.0/pixi-x86_64-apple-darwin.tar.gz) | 36.8 MiB | `native/darwin/x64` |
+| [pixi-x86_64-apple-darwin.tar.gz.sha256](https://github.com/prefix-dev/pixi/releases/download/v0.87.0/pixi-x86_64-apple-darwin.tar.gz.sha256) | 98 B | `native/darwin/x64` |
+| [pixi-x86_64-pc-windows-msvc.exe](https://github.com/prefix-dev/pixi/releases/download/v0.87.0/pixi-x86_64-pc-windows-msvc.exe) | 88.6 MiB | `native/win/x64` |
+| [pixi-x86_64-pc-windows-msvc.msi](https://github.com/prefix-dev/pixi/releases/download/v0.87.0/pixi-x86_64-pc-windows-msvc.msi) | 36.9 MiB | `native/win/x64` |
+| [pixi-x86_64-pc-windows-msvc.msi.sha256](https://github.com/prefix-dev/pixi/releases/download/v0.87.0/pixi-x86_64-pc-windows-msvc.msi.sha256) | 98 B | `native/win/x64` |
+| [pixi-x86_64-pc-windows-msvc.zip](https://github.com/prefix-dev/pixi/releases/download/v0.87.0/pixi-x86_64-pc-windows-msvc.zip) | 33.8 MiB | `native/win/x64` |
+| [pixi-x86_64-pc-windows-msvc.zip.sha256](https://github.com/prefix-dev/pixi/releases/download/v0.87.0/pixi-x86_64-pc-windows-msvc.zip.sha256) | 98 B | `native/win/x64` |
+| [pixi-x86_64-unknown-linux-musl](https://github.com/prefix-dev/pixi/releases/download/v0.87.0/pixi-x86_64-unknown-linux-musl) | 72.7 MiB | `native/linux/x64/musl` |
+| [pixi-x86_64-unknown-linux-musl.tar.gz](https://github.com/prefix-dev/pixi/releases/download/v0.87.0/pixi-x86_64-unknown-linux-musl.tar.gz) | 32.8 MiB | `native/linux/x64/musl` |
+| [pixi-x86_64-unknown-linux-musl.tar.gz.sha256](https://github.com/prefix-dev/pixi/releases/download/v0.87.0/pixi-x86_64-unknown-linux-musl.tar.gz.sha256) | 104 B | `native/linux/x64/musl` |
+| [sha256.sum](https://github.com/prefix-dev/pixi/releases/download/v0.87.0/sha256.sum) | 986 B | `other` |
+| [source.tar.gz](https://github.com/prefix-dev/pixi/releases/download/v0.87.0/source.tar.gz) | 19.6 MiB | `native/unknown` |
+| [source.tar.gz.sha256](https://github.com/prefix-dev/pixi/releases/download/v0.87.0/source.tar.gz.sha256) | 80 B | `other` |
 
 ## 改进这些数据
 
@@ -109,4 +109,4 @@ pixi 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261214.yml` · 2026-12-14T15:42:41Z._
+_数据快照: `data/card/261215.yml` · 2026-12-15T21:25:17Z._
