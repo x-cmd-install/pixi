@@ -30,8 +30,8 @@ Overall score: **6 / 10**
 
 Lowest-scoring checks:
 
-- **Packaging** (-1/10) — packaging workflow not detected
 - **Dangerous-Workflow** (0/10) — dangerous workflow patterns detected
+- **Packaging** (-1/10) — packaging workflow not detected
 - **Binary-Artifacts** (1/10) — binaries present in source code
 
 ## Source
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.87.0` (2026-12-14)
-- **Last commit**: 2026-12-18
+- **Last commit**: 2026-12-19
 - **Assets in release**: 30
 
 ## Popularity
 
-- **Stars**: 8,069 · **Forks**: 614 · **Open issues**: 2,845 · **Contributors**: 312
+- **Stars**: 8,073 · **Forks**: 614 · **Open issues**: 2,845 · **Contributors**: 312
 
 ## Totals (cumulative)
 
-- **Releases**: 157 · **Merged PRs**: 3713 · **Open PRs**: 32 · **Closed issues**: 2270 · **Open issues**: 575 · **Commits**: 4029
+- **Releases**: 157 · **Merged PRs**: 3714 · **Open PRs**: 33 · **Closed issues**: 2270 · **Open issues**: 575 · **Commits**: 4030
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 3 | 108 | 16 | 8 | 26 | 121 |
-| last60d | 2026-10-20 | 8 | 243 | 21 | 39 | 56 | 262 |
-| 90d | 2026-09-20 | 9 | 384 | 23 | 68 | 85 | 394 |
-| last180d | 2026-06-22 | 28 | 701 | 30 | 177 | 163 | 724 |
-| 360d | 2025-12-24 | 43 | 1285 | 32 | 453 | 255 | 1286 |
-| last720d | 2024-12-29 | 86 | 2377 | 32 | 1247 | 462 | 2377 |
+| 30d | 2026-11-20 | 3 | 105 | 17 | 8 | 24 | 99 |
+| last60d | 2026-10-21 | 8 | 241 | 22 | 36 | 54 | 236 |
+| 90d | 2026-09-21 | 9 | 384 | 24 | 67 | 85 | 385 |
+| last180d | 2026-06-23 | 28 | 690 | 31 | 175 | 162 | 690 |
+| 360d | 2025-12-25 | 43 | 1285 | 33 | 453 | 255 | 1280 |
+| last720d | 2024-12-30 | 86 | 2376 | 33 | 1246 | 462 | 2378 |
 
 ## Release assets
 
@@ -109,4 +109,4 @@ Install metadata for pixi lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T05:42:47Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:28:17Z._
