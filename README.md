@@ -14,12 +14,12 @@ x install pixi
 
 ## Code insight
 
-Total: **319,580** lines of code across **1582** files in the top 5 languages.
+Total: **320,980** lines of code across **1582** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 237,910 | 10,634 | 28,589 | 705 |
-| Python | 32,633 | 1,933 | 5,625 | 199 |
+| Rust | 239,040 | 10,638 | 28,696 | 705 |
+| Python | 32,862 | 1,940 | 5,643 | 199 |
 | Json | 30,885 | 0 | 0 | 89 |
 | Toml | 9,501 | 974 | 1,528 | 502 |
 | Yaml | 3,442 | 96 | 189 | 87 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.87.0` (2026-12-14)
-- **Last commit**: 2026-12-19
+- **Last commit**: 2026-12-22
 - **Assets in release**: 30
 
 ## Popularity
 
-- **Stars**: 8,078 · **Forks**: 615 · **Open issues**: 2,845 · **Contributors**: 312
+- **Stars**: 8,079 · **Forks**: 614 · **Open issues**: 2,845 · **Contributors**: 312
 
 ## Totals (cumulative)
 
-- **Releases**: 157 · **Merged PRs**: 3714 · **Open PRs**: 33 · **Closed issues**: 2271 · **Open issues**: 574 · **Commits**: 4030
+- **Releases**: 157 · **Merged PRs**: 3723 · **Open PRs**: 36 · **Closed issues**: 2273 · **Open issues**: 572 · **Commits**: 4039
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 3 | 105 | 17 | 8 | 24 | 99 |
-| last60d | 2026-10-22 | 7 | 237 | 22 | 36 | 54 | 236 |
-| 90d | 2026-09-22 | 9 | 379 | 24 | 65 | 85 | 385 |
-| last180d | 2026-06-24 | 28 | 687 | 31 | 174 | 161 | 690 |
-| 360d | 2025-12-26 | 43 | 1285 | 33 | 453 | 254 | 1280 |
-| last720d | 2024-12-31 | 86 | 2373 | 33 | 1247 | 460 | 2377 |
+| 30d | 2026-11-22 | 3 | 113 | 21 | 9 | 22 | 108 |
+| last60d | 2026-10-23 | 6 | 243 | 26 | 38 | 51 | 245 |
+| 90d | 2026-09-23 | 9 | 386 | 28 | 67 | 83 | 394 |
+| last180d | 2026-06-25 | 27 | 685 | 34 | 174 | 157 | 699 |
+| 360d | 2025-12-27 | 43 | 1294 | 36 | 455 | 252 | 1289 |
+| last720d | 2025-01-01 | 86 | 2382 | 36 | 1248 | 458 | 2383 |
 
 ## Release assets
 
@@ -109,4 +109,4 @@ Install metadata for pixi lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:19:01Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T06:59:27Z._
