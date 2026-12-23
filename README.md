@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 8,079 · **Forks**: 614 · **Open issues**: 2,845 · **Contributors**: 312
+- **Stars**: 8,084 · **Forks**: 614 · **Open issues**: 2,845 · **Contributors**: 312
 
 ## Totals (cumulative)
 
-- **Releases**: 157 · **Merged PRs**: 3723 · **Open PRs**: 36 · **Closed issues**: 2273 · **Open issues**: 572 · **Commits**: 4039
+- **Releases**: 157 · **Merged PRs**: 3725 · **Open PRs**: 36 · **Closed issues**: 2275 · **Open issues**: 570 · **Commits**: 4041
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 3 | 113 | 21 | 9 | 22 | 108 |
-| last60d | 2026-10-23 | 6 | 243 | 26 | 38 | 51 | 245 |
-| 90d | 2026-09-23 | 9 | 386 | 28 | 67 | 83 | 394 |
-| last180d | 2026-06-25 | 27 | 685 | 34 | 174 | 157 | 699 |
-| 360d | 2025-12-27 | 43 | 1294 | 36 | 455 | 252 | 1289 |
-| last720d | 2025-01-01 | 86 | 2382 | 36 | 1248 | 458 | 2383 |
+| 30d | 2026-11-23 | 3 | 114 | 21 | 11 | 20 | 110 |
+| last60d | 2026-10-24 | 6 | 245 | 26 | 38 | 48 | 247 |
+| 90d | 2026-09-24 | 9 | 388 | 28 | 69 | 80 | 396 |
+| last180d | 2026-06-26 | 26 | 682 | 34 | 174 | 155 | 701 |
+| 360d | 2025-12-28 | 43 | 1296 | 36 | 456 | 249 | 1291 |
+| last720d | 2025-01-02 | 86 | 2383 | 36 | 1236 | 455 | 2385 |
 
 ## Release assets
 
@@ -109,4 +109,4 @@ Install metadata for pixi lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T06:59:27Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:24:23Z._
