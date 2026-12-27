@@ -30,8 +30,8 @@ Overall score: **6 / 10**
 
 Lowest-scoring checks:
 
-- **Dangerous-Workflow** (0/10) — dangerous workflow patterns detected
 - **Packaging** (-1/10) — packaging workflow not detected
+- **Dangerous-Workflow** (0/10) — dangerous workflow patterns detected
 - **Binary-Artifacts** (1/10) — binaries present in source code
 
 ## Source
@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 8,091 · **Forks**: 617 · **Open issues**: 2,845 · **Contributors**: 313
+- **Stars**: 8,094 · **Forks**: 617 · **Open issues**: 2,845 · **Contributors**: 313
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 2 | 99 | 21 | 9 | 17 | 111 |
-| last60d | 2026-10-27 | 6 | 226 | 27 | 34 | 45 | 248 |
-| 90d | 2026-09-27 | 9 | 385 | 29 | 68 | 74 | 397 |
-| last180d | 2026-06-29 | 26 | 678 | 33 | 170 | 155 | 702 |
-| 360d | 2025-12-31 | 43 | 1291 | 36 | 455 | 246 | 1292 |
-| last720d | 2025-01-05 | 86 | 2374 | 36 | 1221 | 448 | 2371 |
+| 30d | 2026-11-27 | 2 | 97 | 21 | 9 | 17 | 111 |
+| last60d | 2026-10-28 | 6 | 220 | 27 | 33 | 45 | 248 |
+| 90d | 2026-09-28 | 9 | 384 | 29 | 67 | 74 | 397 |
+| last180d | 2026-06-30 | 25 | 667 | 33 | 168 | 155 | 702 |
+| 360d | 2026-01-01 | 43 | 1291 | 36 | 455 | 246 | 1292 |
+| last720d | 2025-01-06 | 86 | 2369 | 36 | 1218 | 447 | 2371 |
 
 ## Release assets
 
@@ -109,4 +109,4 @@ Install metadata for pixi lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T06:23:54Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T06:14:57Z._
