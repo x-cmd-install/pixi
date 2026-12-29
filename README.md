@@ -30,8 +30,8 @@ Overall score: **6 / 10**
 
 Lowest-scoring checks:
 
-- **Packaging** (-1/10) — packaging workflow not detected
 - **Dangerous-Workflow** (0/10) — dangerous workflow patterns detected
+- **Packaging** (-1/10) — packaging workflow not detected
 - **Binary-Artifacts** (1/10) — binaries present in source code
 
 ## Source
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.87.0` (2026-12-14)
-- **Last commit**: 2026-12-25
+- **Last commit**: 2026-12-29
 - **Assets in release**: 30
 
 ## Popularity
 
-- **Stars**: 8,095 · **Forks**: 617 · **Open issues**: 2,845 · **Contributors**: 313
+- **Stars**: 8,099 · **Forks**: 618 · **Open issues**: 2,846 · **Contributors**: 313
 
 ## Totals (cumulative)
 
-- **Releases**: 157 · **Merged PRs**: 3726 · **Open PRs**: 36 · **Closed issues**: 2276 · **Open issues**: 569 · **Commits**: 4042
+- **Releases**: 157 · **Merged PRs**: 3729 · **Open PRs**: 38 · **Closed issues**: 2276 · **Open issues**: 570 · **Commits**: 4045
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 2 | 97 | 21 | 9 | 17 | 72 |
-| last60d | 2026-10-29 | 6 | 215 | 27 | 33 | 40 | 192 |
-| 90d | 2026-09-29 | 9 | 379 | 29 | 67 | 73 | 375 |
-| last180d | 2026-07-01 | 24 | 664 | 33 | 163 | 155 | 660 |
-| 360d | 2026-01-02 | 43 | 1289 | 36 | 454 | 245 | 1284 |
-| last720d | 2025-01-07 | 85 | 2366 | 36 | 1216 | 445 | 2365 |
+| 30d | 2026-11-29 | 2 | 100 | 23 | 9 | 18 | 75 |
+| last60d | 2026-10-30 | 6 | 207 | 29 | 32 | 41 | 195 |
+| 90d | 2026-09-30 | 9 | 373 | 31 | 66 | 74 | 378 |
+| last180d | 2026-07-02 | 23 | 662 | 34 | 160 | 152 | 663 |
+| 360d | 2026-01-03 | 43 | 1292 | 38 | 454 | 246 | 1287 |
+| last720d | 2025-01-08 | 85 | 2368 | 38 | 1214 | 444 | 2366 |
 
 ## Release assets
 
@@ -109,4 +109,4 @@ Install metadata for pixi lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:09:48Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:32:29Z._
