@@ -30,8 +30,8 @@ x install pixi
 
 评分最低的几项:
 
-- **Dangerous-Workflow** (0/10) — dangerous workflow patterns detected
 - **Packaging** (-1/10) — packaging workflow not detected
+- **Dangerous-Workflow** (0/10) — dangerous workflow patterns detected
 - **Binary-Artifacts** (1/10) — binaries present in source code
 
 ## 源代码
@@ -48,22 +48,22 @@ x install pixi
 
 ## 流行度
 
-- **Star**: 8,099 · **Fork**: 618 · **开放 issue**: 2,846 · **贡献者**: 313
+- **Star**: 8,103 · **Fork**: 619 · **开放 issue**: 2,846 · **贡献者**: 313
 
 ## 累计统计
 
-- **发布数**: 157 · **已合并 PR**: 3729 · **开放 PR**: 38 · **已关闭 issue**: 2276 · **开放 issue**: 570 · **提交数**: 4045
+- **发布数**: 157 · **已合并 PR**: 3736 · **开放 PR**: 39 · **已关闭 issue**: 2277 · **开放 issue**: 569 · **提交数**: 4052
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 2 | 100 | 23 | 9 | 18 | 75 |
-| last60d | 2026-10-30 | 6 | 207 | 29 | 32 | 41 | 195 |
-| 90d | 2026-09-30 | 9 | 373 | 31 | 66 | 74 | 378 |
-| last180d | 2026-07-02 | 23 | 662 | 34 | 160 | 152 | 663 |
-| 360d | 2026-01-03 | 43 | 1292 | 38 | 454 | 246 | 1287 |
-| last720d | 2025-01-08 | 85 | 2368 | 38 | 1214 | 444 | 2366 |
+| 30d | 2026-11-30 | 2 | 104 | 24 | 9 | 17 | 82 |
+| last60d | 2026-10-31 | 6 | 214 | 30 | 33 | 40 | 202 |
+| 90d | 2026-10-01 | 9 | 374 | 32 | 61 | 73 | 385 |
+| last180d | 2026-07-03 | 23 | 660 | 35 | 159 | 149 | 670 |
+| 360d | 2026-01-04 | 43 | 1299 | 39 | 455 | 245 | 1294 |
+| last720d | 2025-01-09 | 85 | 2371 | 39 | 1212 | 441 | 2373 |
 
 ## Release 资产
 
@@ -109,4 +109,4 @@ pixi 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261229.yml` · 2026-12-29T07:32:30Z._
+_数据快照: `data/card/261230.yml` · 2026-12-30T07:02:50Z._

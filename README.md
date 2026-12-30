@@ -30,8 +30,8 @@ Overall score: **6 / 10**
 
 Lowest-scoring checks:
 
-- **Dangerous-Workflow** (0/10) — dangerous workflow patterns detected
 - **Packaging** (-1/10) — packaging workflow not detected
+- **Dangerous-Workflow** (0/10) — dangerous workflow patterns detected
 - **Binary-Artifacts** (1/10) — binaries present in source code
 
 ## Source
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 8,099 · **Forks**: 618 · **Open issues**: 2,846 · **Contributors**: 313
+- **Stars**: 8,103 · **Forks**: 619 · **Open issues**: 2,846 · **Contributors**: 313
 
 ## Totals (cumulative)
 
-- **Releases**: 157 · **Merged PRs**: 3729 · **Open PRs**: 38 · **Closed issues**: 2276 · **Open issues**: 570 · **Commits**: 4045
+- **Releases**: 157 · **Merged PRs**: 3736 · **Open PRs**: 39 · **Closed issues**: 2277 · **Open issues**: 569 · **Commits**: 4052
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 2 | 100 | 23 | 9 | 18 | 75 |
-| last60d | 2026-10-30 | 6 | 207 | 29 | 32 | 41 | 195 |
-| 90d | 2026-09-30 | 9 | 373 | 31 | 66 | 74 | 378 |
-| last180d | 2026-07-02 | 23 | 662 | 34 | 160 | 152 | 663 |
-| 360d | 2026-01-03 | 43 | 1292 | 38 | 454 | 246 | 1287 |
-| last720d | 2025-01-08 | 85 | 2368 | 38 | 1214 | 444 | 2366 |
+| 30d | 2026-11-30 | 2 | 104 | 24 | 9 | 17 | 82 |
+| last60d | 2026-10-31 | 6 | 214 | 30 | 33 | 40 | 202 |
+| 90d | 2026-10-01 | 9 | 374 | 32 | 61 | 73 | 385 |
+| last180d | 2026-07-03 | 23 | 660 | 35 | 159 | 149 | 670 |
+| 360d | 2026-01-04 | 43 | 1299 | 39 | 455 | 245 | 1294 |
+| last720d | 2025-01-09 | 85 | 2371 | 39 | 1212 | 441 | 2373 |
 
 ## Release assets
 
@@ -109,4 +109,4 @@ Install metadata for pixi lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:32:29Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T07:02:47Z._
